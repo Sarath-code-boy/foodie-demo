@@ -1,0 +1,251 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<style>
+    body
+    {
+        padding: 0;
+        margin: 0;
+    }
+    
+    form
+    {
+        text-align: center;
+        margin-top: -450px;
+        padding: 20px;
+        box-shadow: 1px 1px 10px gray;
+        width: 300px;
+        margin-left: 700px;
+        height: 410px;
+        
+    }
+    @media screen and (max-width:600px)
+    {
+        form
+        {
+            margin-left: 200px;
+            width: 200px;
+            height: 210px;
+            margin-top: -250px;
+            
+            
+        }
+    }
+    @media screen and (max-width:600px)
+    {
+        .inside
+        {
+           margin-top: 20px;
+           padding: -20px;
+           font-size: 10px;
+
+            
+        }
+    }
+    
+    .inside
+    {
+        margin-top: 50px;
+    }
+    .inside>h2:hover
+    {
+        color: rgb(255, 115, 0);
+        cursor: pointer;
+    }
+    input
+    {
+        padding: 5px;
+        margin: 5px;
+        border-radius: 5px;
+    }
+    input:valid
+    {
+        border-color: rgb(41, 216, 38);
+    }
+     input:invalid
+    {
+        border-color: rgb(255, 115, 0);
+    }
+    input:hover
+    {
+        box-shadow: 1px 1px 10px orangered;
+        transition: 1s;
+    }
+    .rem
+    {
+        margin-left: 40px;
+        margin-bottom: 10px;
+        
+    }
+   
+    .pizza
+    {
+        width: 400px;
+        height: 450px;
+        margin-left: 300px;
+        margin-top: 100px;
+        box-shadow: 1px 1px 10px grey;
+        
+    }
+     @media screen and (max-width:600px)
+   {
+      .pizza
+      {
+        margin-left: 0px;
+        width: 200px;
+        height: 250px;
+
+      }
+   }
+
+   
+    button 
+    {
+        padding: 10px;
+        width: 50px;
+        margin-top: 10px;
+        text-decoration: none;
+        background-color: orangered;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        margin-left: -20px;
+        cursor: pointer;
+    }
+    button:hover
+    {
+        box-shadow: 1px 1px 10px orangered;
+        transition: 1s;
+    }
+   
+    .last
+    {
+        margin-left: -30px;
+    }
+    .btn
+    {
+        width: 90px;
+        margin-left:10px ;
+        
+    }
+    button a
+    {
+        text-decoration: none;
+        color: white;
+    }
+    @media screen and (max-width: 600px)
+{
+    body
+    {
+        width: 100%;
+        overflow-x: hidden;
+        background-color: white;
+    }
+
+    /* Login image */
+    .pizza
+    {
+        display: block;
+        width: 90% !important;
+        height: 250px !important;
+        margin: 20px auto 0 auto !important;
+        object-fit: cover;
+    }
+
+    /* Login form */
+    form
+    {
+        width: 80%;
+        height: auto;
+        margin: 20px auto !important;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .inside
+    {
+        margin-top: 10px;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .inside h2
+    {
+        font-size: 24px;
+    }
+
+    /* Input */
+    input[type="text"],
+    input[type="password"]
+    {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 8px;
+    }
+
+    /* Remember me */
+    .rem
+    {
+        margin-left: 0;
+        margin-bottom: 10px;
+        font-size: 12px;
+    }
+
+    .rem input[type="checkbox"]
+    {
+        width: auto;
+    }
+
+    .rem a
+    {
+        font-size: 12px;
+    }
+
+    /* Login button */
+    button
+    {
+        margin-left: 0;
+        padding: 10px 15px;
+        width: auto;
+    }
+
+    .last
+    {
+        margin-left: 0;
+    }
+
+    .btn
+    {
+        width: 90px;
+        margin-left: 0;
+    }
+}
+    
+</style>
+<body>
+    <img src="login.jpg" alt="" class="pizza">
+    
+    <form>
+        
+        <div class="inside">
+        <h2>Login</h2>
+        <input type="text/email" placeholder="Username or Email" required pattern="[a-zA-z]{5,}">
+        <br>
+        <input type="password" placeholder="password" required pattern="[0-9]{5,}">
+        <br>
+        <div class="rem">
+        <input type="checkbox"><label>Remember Me</label> 
+        <a href="#">Forget Password</a>
+        <br>
+        <button type="submit"> <a href="index.html">Login</a></button>
+        <div class="last">
+            <p class="quets">Don't have an account?</p>
+            <button type="submit" class="btn" > <a href="Register.html">Register</a></button>
+        </div>
+        </div>
+    </form>
+</body>
+</html>

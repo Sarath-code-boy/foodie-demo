@@ -1,0 +1,593 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie</title>
+</head>
+<style>
+    body
+    {
+        font-family:sans-serif;
+        padding: 0;
+        margin: 0;
+        background-color: rgb(255, 250, 240);
+        backdrop-filter: blur(20px);
+    }
+    .food
+    {
+        display: flex;
+        background-color: rgb(0, 0, 0);
+        padding: 10px;
+        color: rgb(254, 131, 0);
+        
+    }
+    nav
+    {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+        margin-left: 400px;
+        color: white;
+        cursor: pointer;
+        
+        
+    }
+    nav li 
+    {
+        
+        list-style: none;
+        
+    }
+    nav li a
+    {
+        text-decoration: none;
+        color: white;
+    }
+    nav li a:hover
+    {
+        color: rgb(255, 136, 0);
+        /* text-decoration: underline; */
+    }
+    .food a>img 
+    {
+        display: flex;
+        margin: 30;
+        margin-left: 350px;  
+        padding: 10px;
+        background-color: black;
+        border-radius: 10px; 
+    }
+    .get:hover
+    {
+        box-shadow: 1px 1px 10px orange;
+        transition: 1s;
+        
+    }
+    .content
+    {
+        background-image: url(intro-1585173463.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 80px;
+        padding-bottom: 200px;
+        color: white;
+        font-size: 20px;
+    }
+    .delicious
+    {
+        color: rgb(254, 131, 0);
+    }
+    .fist-button
+    {
+        padding: 10px;
+        border: none;
+        margin-left: 40px;
+        background-color:rgb(254, 131, 0) ;
+        border-radius: 5px;
+    }
+    .fist-button:hover
+    {
+        box-shadow: 1px 1px 30px rgb(255, 157, 0);
+        cursor: pointer;
+    }
+    .search
+    {
+       padding: 5px;
+       text-align: center;
+    }
+    input
+    {
+        padding: 10px;
+        border-color: rgb(254, 131, 0);
+        border-radius: 5px;
+    }
+    .button-two
+    {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background-color: rgb(255, 128, 0);
+        
+    }
+    .button-two:hover
+    {
+        box-shadow: 1px 1px 30px rgb(255, 157, 0);
+        cursor: pointer;
+    }
+    .cat
+    {
+        display: flex;
+        padding: 20px;
+        
+    }
+    .cat-2
+    {
+        margin-left: 950px;
+        color: rgb(255, 128, 0);
+    }
+    .categories
+    {
+        display: flex;
+        gap: 30px;
+        padding: 40px;
+        justify-content: center;
+        font-weight: bold;
+        
+    }
+    .pizza
+    {
+        box-shadow: 1px 1px 10px grey;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px;
+        background-color: white;
+        transition: 2s;
+    }
+    .pizza:hover
+    {
+        transform: translateY(-20px);
+    }
+    .burger
+    {
+        box-shadow: 1px 1px 10px grey;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px;
+        background-color: white;
+        transition: 2s;
+    }
+    .burger:hover
+    {
+        transform: translateY(-20px);
+    }
+    
+    .chicken
+    {
+        box-shadow: 1px 1px 10px grey;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px; 
+        background-color: white; 
+        transition: 2s;  
+    }
+    .chicken:hover
+    {
+        transform: translateY(-20px);
+    }
+    .noodles
+    {
+        box-shadow: 1px 1px 10px grey;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px;
+        background-color: white;
+        transition: 2s;
+
+    }
+    .noodles:hover
+    {
+        transform: translateY(-20px);
+    }
+    .drink
+    {
+        box-shadow: 1px 1px 10px grey;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px;
+        background-color: white;
+        transition: 2s;
+    }
+    .drink:hover
+    {
+        transform: translateY(-20px);
+    }
+    .cake
+    {
+        box-shadow: 1px 1px 10px grey;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px;
+        background-color: white;
+        transition: 2s;
+    }
+    .cake:hover
+    {
+        transform: translateY(-20px);
+    }
+    .pop
+    {
+        padding: 20px;
+    }
+    .popular
+    {
+        display: flex;
+        padding: 10px;
+        gap: 50px;
+        justify-content: center;
+    }
+    .Veg-pizza
+    {
+       box-shadow: 1px 1px 10px grey;
+       padding: 10px;
+       width: 150px;
+       text-align: center;
+       background-color: white;
+       border-radius: 10px;
+       transition: 2s;
+    }
+    .Veg-pizza:hover
+    {
+        transform: translateY(-20px);
+    }
+    .chicken-burger
+    {
+       box-shadow: 1px 1px 10px grey;
+       padding: 10px;
+       width: 150px;
+       text-align: center;
+       background-color: white;
+       border-radius: 10px;
+       transition: 2s;
+       
+    }
+    .chicken-burger:hover
+    {
+        transform: translateY(-20px);
+    }
+    .fried-chicken
+    {
+       box-shadow: 1px 1px 10px grey;
+       padding: 10px;
+       width: 150px;
+       text-align: center;
+       background-color: white;
+       border-radius: 10px;
+       transition: 2s;
+       
+    }
+    .fried-chicken:hover
+    {
+        transform: translateY(-20px);
+    }
+    .fried-chicken
+    {
+       box-shadow: 1px 1px 10px grey;
+       padding: 10px;
+       width: 150px;
+       text-align: center;
+       background-color: white;
+       border-radius: 10px;
+       transition: 2s;
+    }
+    .veg-noodles
+    {
+       box-shadow: 1px 1px 10px grey;
+       padding: 10px;
+       width: 150px;
+       text-align: center;
+       background-color: white;
+       border-radius: 10px;
+       transition: 2s;
+    }
+    .veg-noodles:hover
+    {
+        transform: translateY(-20px);
+    }
+    .order
+    {
+        border-style: none;
+        background-color: rgb(255, 145, 0);
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 2s;
+    }
+    footer
+    {
+        text-align: center;
+        background-color: rgb(255, 120, 3);
+        padding: 30px;
+        margin-top: 10px;
+    }
+    @media screen and (max-width: 600px)
+{
+    body
+    {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Header */
+    .food
+    {
+        display: flex;
+        align-items: center;
+        padding: 8px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .food h1
+    {
+        font-size: 25px;
+        margin: 0;
+    }
+
+    nav
+    {
+        display: flex;
+        gap: 10px;
+        margin-left: auto;
+        font-size: 12px;
+    }
+
+    nav li
+    {
+        list-style: none;
+    }
+
+    .food a > img
+    {
+        margin: 0;
+        padding: 5px;
+        width: 25px !important;
+        height: 25px !important;
+    }
+
+
+    /* Hero Section */
+    .content
+    {
+        padding: 50px 20px;
+        padding-bottom: 80px;
+        background-size: cover;
+        background-position: center;
+        font-size: 15px;
+        min-height: 250px;
+        box-sizing: border-box;
+    }
+
+    .content h2
+    {
+        font-size: 25px;
+    }
+
+    .content p
+    {
+        font-size: 14px;
+    }
+
+    .fist-button
+    {
+        margin-left: 0;
+        padding: 10px 15px;
+    }
+
+
+    /* Search */
+    .search
+    {
+        display: flex;
+        justify-content: center;
+        gap: 5px;
+        padding: 15px 5px;
+    }
+
+    .search input
+    {
+        width: 65%;
+        box-sizing: border-box;
+    }
+
+    .button-two
+    {
+        width: 25%;
+    }
+
+
+    /* Category Heading */
+    .cat
+    {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+    }
+
+    .cat p
+    {
+        margin: 0;
+    }
+
+    .cat-2
+    {
+        margin-left: 0;
+    }
+
+
+    /* Categories */
+    .categories
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 15px;
+        justify-content: center;
+    }
+
+    .pizza,
+    .Burger,
+    .chicken,
+    .noodles,
+    .drink,
+    .cake
+    {
+        width: 90px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .categories img
+    {
+        width: 70px !important;
+        height: 70px !important;
+    }
+
+
+    /* Popular Dishes */
+    .popular
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+        justify-content: center;
+    }
+
+    .Veg-pizza,
+    .chicken-burger,
+    .fried-chicken,
+    .veg-noodles
+    {
+        width: 130px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .popular img
+    {
+        width: 90px !important;
+        height: 90px !important;
+    }
+
+    .order
+    {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+
+    /* Footer */
+    footer
+    {
+        padding: 20px 10px;
+        font-size: 12px;
+    }
+}
+
+</style>
+<body>
+    <div class="food">
+        <h1>Foodie</h1>
+        <nav>
+            <li><a href="">Home</a></li>
+            <li><a href="menu page.html">Menu</a></li>
+            <li> <a href="">Offers</a></li>
+            <li><a href="card page.html">Cart</a></li>
+            <li><a href="Login.html">login</a></li>
+        </nav>
+        <a href="menu page.html">
+        <img src="buy 1.png" alt="" class="get" style="width: 30px; height:30px;">
+        </a>
+    </div>
+    <div class="content">
+        <h2 class="delicious">Delicious Food</h2>
+        <h2>Delivered To You</h2>
+        <p>choose your favoriet food from our wide</p>
+        <p>range of delicious meals.</p>
+        <a href="Register.html">
+        <button class="fist-button">Order Now</button>
+        </a>
+    </div>
+    <div class="search">
+        <input type="text" placeholder="search for food...">
+        <button class="button-two">Search</button>
+    </div>
+    <div class="cat">
+        <p>Categories</p>
+        <p class="cat-2">View All ></p>
+        </div>
+        
+    <div class="categories">
+         <div class="pizza">
+            <img src="pngwing.com.png" alt="" style="width: 100px; height: 100px;">
+            <p>Pizza</p>
+         </div>
+         <div class="Burger">
+            <img src="pngwing.com (1).png" alt="" style="width: 100px; height: 100px;">
+            <p>Burger</p>
+         </div>
+         <div class="chicken">
+             <img src="pngwing.com (2).png" alt="" style="width: 100px; height: 100px;">
+             <p>chicken</p>
+         </div>
+         <div class="noodles">
+            <img src="pngwing.com (3).png" alt="" style="width: 100px; height: 100px;">
+            <p>noodles</p>
+         </div>
+         <div class="drink">
+            <img src="pngwing.com (4).png" alt="" style="width: 100px; height: 100px;">
+            <p>Drinks</p>
+         </div>
+         <div class="cake">
+            <img src="pngwing.com (5).png" alt="" width="100px" height="100px">
+            <p>Cake</p>
+         </div>
+    </div>
+    <div class="cat">
+    <p>Popular Dishes</p>
+    <p class="cat-2">View All ></p>
+    </div>
+    <div class="popular">
+        <div class="Veg-pizza">
+            <img src="pngwing.com (6).png" alt="" width="100px" height="100px">
+            <p>Veg Pizza</p>
+            <p>star</p>
+             <p>$299</p>
+             <button class="order">Add to Cart</button>
+        </div>
+        <div class="chicken-burger">
+           <img src="pngwing.com (7).png" alt="" width="100px" height="100px">
+           <p>Chicken Burger</p>
+           <p>star</p>
+           <p>$199</p>
+           <button class="order">Add to Cart</button>
+        </div>
+        <div class="fried-chicken">
+            <img src="pngwing.com (8).png" alt="" width="100px" height="100px">
+            <p>Fried chicken</p>
+            <p>star</p>
+            <p>$249</p>
+            <button class="order">Add to Cart</button>
+        </div>
+        <div class="veg-noodles">
+            <img src="pngwing.com (9).png" alt="" width="120px" height="100px">
+          <p>Veg Noodles</p>
+          <p>star</p>
+          <p>$179</p>
+          <button class="order">Add to Card</button>
+        </div>
+    </div>
+    <footer>&copy;Foodies Food Service / Designed By Sarath</footer>
+</body>
+</html>

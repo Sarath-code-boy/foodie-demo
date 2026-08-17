@@ -1,0 +1,355 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu page</title>
+</head>
+<style>
+   body
+   {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: whitesmoke;
+   } 
+   .head
+   {
+    font-size: 30px;
+    margin-left: 50px;
+   }
+   .vertical
+   {
+    display: flex;
+    list-style: none;
+    padding: 15px;
+    gap: 10px;
+    box-shadow: 1px 1px 5px grey;
+    color: rgb(255, 145, 0);
+    font-size: 18px;
+   }
+   .nav1 
+   {
+     display: flex;
+     margin-left: 400px;
+     gap: 30px;
+     align-items: center;
+     color: black;
+     
+   }
+   .nav1 li:hover
+   {
+    color: rgb(255, 115, 0);
+    cursor: pointer;
+   }
+   .horizantal
+   {
+    padding: 20px;
+    gap: 20px;
+    flex-direction: column;
+    box-shadow: 0px 0px 5px grey;
+    width: 200px;
+    height: 600px;
+   }
+   .nav2 li
+   {
+    
+    list-style: none;
+    gap: 30px;  
+    padding: 10px;
+    width: 200px;
+    font-size: 20px;
+    /* font-family: Georgia, 'Times New Roman', Times, serif; */
+    
+   }
+   .nav2 li:hover
+   {
+    background-color: rgb(255, 145, 0);
+    border-radius: 5px;
+   }
+   .cat-3
+   {
+    font-size: 25px;
+    /* text-decoration: underline; */
+    text-shadow: 1px 1px 10px grey;
+   }
+   .menu
+   {
+    font-size: 30px;
+   }
+   .contant
+   {
+    display: flex;
+    gap: 160px;
+    
+   }
+   .contant-2
+   {
+    display: flex;
+    gap: 160px;
+   }
+   .contant-3
+   {
+    display: flex;
+    gap: 170px;
+   }
+   .order
+   {
+    margin-top: -600px;
+    margin-left: 400px;
+   }
+   .image-1
+   {
+    width: 80px;
+    height: auto;
+   }
+   .inside
+   {
+    padding: 10px;
+    background-color: white;
+    margin-bottom: 20px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 1px 1px 5px;
+    cursor: pointer; 
+    transition: 1s;
+   }
+   .inside:hover
+   {
+      transform: translateY(-20px);
+   }
+   .inside>p
+   {
+    font-weight: bold;
+   }
+   button
+   {
+    background-color: orangered;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+   }
+   li a
+   {
+    text-decoration: none;
+    color: black;
+   }
+   li a:hover
+   {
+     color: orangered;
+   }
+   @media screen and (max-width: 600px)
+{
+    body
+    {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Top navigation */
+    .vertical
+    {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .head
+    {
+        font-size: 25px;
+        margin: 0;
+    }
+
+    .nav1
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-left: auto;
+        font-size: 12px;
+    }
+
+    .nav1 li
+    {
+        list-style: none;
+    }
+
+
+    /* Side category menu */
+    .horizantal
+    {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        box-sizing: border-box;
+        box-shadow: 0px 0px 5px grey;
+    }
+
+    .menu
+    {
+        font-size: 25px;
+        margin: 5px 0;
+    }
+
+    .cat-3
+    {
+        font-size: 20px;
+        margin: 10px 0;
+    }
+
+    .nav2
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav2 li
+    {
+        width: auto;
+        padding: 8px 12px;
+        font-size: 14px;
+        list-style: none;
+        border-radius: 5px;
+    }
+
+
+    /* Products */
+    .order
+    {
+        margin: 20px 0 0 0;
+        width: 100%;
+    }
+
+    .contant,
+    .contant-2,
+    .contant-3
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+
+
+    /* Product card */
+    .inside
+    {
+        width: 140px;
+        padding: 10px;
+        margin-bottom: 0;
+        box-sizing: border-box;
+    }
+
+    .image-1
+    {
+        width: 80px;
+        height: 80px;
+        object-fit: contain;
+    }
+
+    .inside h2
+    {
+        font-size: 17px;
+    }
+
+    .inside p
+    {
+        font-size: 15px;
+    }
+
+    .inside button
+    {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
+   
+</style>
+<body>
+    <div class="vertical">
+    <h2 class="head">Foodie</h2>
+    <nav class="nav1">
+        <li> <a href="index.html">Home</a></li>
+        <li><a href="menu page.html">Menu</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="card page.html">Card</a></li>
+        <li><a href="Login.html">Login</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </nav>
+    </div>
+    <div  class="horizantal">
+        <h3 class="menu">Our Menu</h3>
+        <p class="cat-3">Categories</p>
+        <nav class="nav2">
+            <li>All</li>
+            <li>Pizza</li>
+            <li>Burger</li>
+            <li>Chicken</li>
+            <li>Noodles</li>
+            <li>Drinks </li>
+            <li>Cakes</li>
+           
+        </nav>
+         
+    </div>
+    <div class="order">
+    <div class="contant">
+    <div class="inside">
+        <img src="pngwing.com (6).png" alt="" class="image-1">    
+        <h2>Pizza</h2>
+        <img src="Star.png" alt="">
+        <p>₹299</p>
+        <button>Add to Cart</button>
+    </div>
+    <div class="inside">
+        <img src="pngwing.com (7).png" alt="" class="image-1">
+        <h2>Chicken burger</h2>
+        <img src="Star.png" alt="">
+        <p>₹199</p>
+        <button>Add to Cart</button>
+    </div>
+    </div>
+    <div class="contant-2">
+    <div class="inside">
+        <img src="pngwing.com (2).png" alt="" class="image-1">
+        <h2>Peri Chicken</h2>
+        <img src="Star.png" alt="">
+        <p>₹249</p>
+        <button>Aadd to Cart</button>
+    </div>
+    <div class="inside">
+        <img src="pngwing.com (9).png" alt="" class="image-1">
+        <h2>Veg Noodles</h2>
+        <img src="Star.png" alt="">
+        <p>₹299</p>
+        <button>Add to Cart</button>
+    </div>
+    </div>
+    <div class="contant-3">
+    <div class="inside">
+        <img src="pngwing.com (4).png" alt="" class="image-1">
+        <h2>Cold Coffee </h2>
+        <img src="Star.png" alt="">
+        <p>₹109</p>
+        <button>Aadd to Cart</button>
+    </div>
+    <div class="inside">
+        <img src="pngwing.com (5).png" alt="" class="image-1">
+        <h2>chocolate Cake</h2>
+        <img src="Star.png" alt="">
+        <p>₹149</p>
+        <button>Add to Cart</button>
+    </div>
+    </div>
+    </div>
+
+
+</body>
+</html>

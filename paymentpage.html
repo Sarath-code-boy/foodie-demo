@@ -1,0 +1,172 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payment Page</title>
+</head>
+<style>
+    body
+    {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        background-color: whitesmoke;
+    }
+    .head
+    {
+        color: orangered;
+        margin-left: 30px;
+        margin-top: 30px;
+    }
+    nav
+    {
+        margin-left: 40px;
+        background-color: white;
+        width: 200px;
+        padding: 50px;
+        box-shadow: 0px 0px 3px grey ;
+        border-radius: 5px;
+        
+    }
+    .one
+    {
+        margin-left: 80px;
+        font-weight: bold;
+    }
+    .two
+    {
+        margin-left: 40px;
+        font-weight: bold;
+    }
+    .three
+    {
+        margin-left: 75px;
+        font-weight: bold;
+    }
+    .four
+    {
+        margin-left: 105px;
+        font-weight: bold;
+        color: rgb(3, 174, 3);
+        
+    }
+
+    section
+    {
+        margin-top: -310px;
+        margin-left: 400px;
+         box-shadow: 0px 0px 3px grey ;
+         padding: 50px;
+         width: 600px;
+         border-radius: 5px;
+
+    }
+    .left>input
+    {
+        padding-bottom: 10px;
+    }
+    .round>input
+    {
+        margin-bottom: 20px;
+    }
+    .right
+    {
+        margin-top: -150px;
+        margin-left: 200px;      
+    }
+    /* .right>input
+    {
+        margin-top: 10px;
+    } */
+    .name
+    {
+        margin-bottom: 10px;
+    }
+    button
+    {
+        margin-top: 10px;
+        padding: 10px;
+        width: 170px;
+        border: none;
+        background-color: orangered;
+        border-radius: 5px;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    button:hover
+    {
+        box-shadow: 1px 1px 20px orangered;
+    }
+    .name>input
+    {
+        padding: 5px;
+        
+    }
+    input:valid
+    {
+        border-color: rgb(255, 75, 4);
+        
+    }
+    input:invalid
+    {
+        border-color: orangered;
+    }
+    .round>input
+    {
+       color: orangered;
+    }
+    input
+    {
+        border-radius: 5px ;
+    }
+    .name>label
+    {
+        font-size: 18px;
+    }
+    button a
+    {
+        text-decoration: none;
+        color: white;
+    }
+</style>
+<body>
+    <h2 class="head">Foodie</h2>
+    <nav>
+        <h3>Order Summary</h3>
+        <p>Veg Pizza <span class="one">₹299</span></p>
+        <p>Checken Burger <span class="two">₹199</span></p>
+        <p>cold coffe <span class="three">₹129</span></p><hr>
+        <p>Total <span class="four">₹627</span></p>
+    </nav>
+    <section>
+        <div class="left">
+        <h2>Payment Method</h2>
+        <div class="round">
+        <input type="radio"><label>Case on Delivery</label><br>
+        <input type="radio"><label>Credit/Debot Card</label><br>
+        <input type="radio"><label>UPI</label><br>
+        <input type="radio"><label>Net Banking</label><br>
+        </div>
+        </div>
+        <div class="right">
+            <div class="name">
+            <label>Card Holder Name</label><br>
+            <input type="text" placeholder="Enter the name" pattern="[A-Za-z]{5,}" required><br>
+            </div>
+            <div class="name">
+            <label>Card Number</label><br>
+            <input type="number" placeholder="1234 5678 9012 3456" pattern="[0-9]{16}" required><br>
+            </div>
+            <div class="name">
+            <label>Expire Date</label><br>
+            <input type="text" placeholder="MM/YY" pattern="[0-9]" required>
+            <label>CVV</label>
+            <input type="text" placeholder="123" pattern="[0-9]" required><br>
+            </div>
+           
+            <button type="submit"> <a href="order conform.html">Pay Now</a></button>
+        </div>
+    </section>
+</body>
+</html>
